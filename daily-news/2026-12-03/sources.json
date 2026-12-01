@@ -1,0 +1,133 @@
+{
+  "share_date": "2026-12-03",
+  "weekday": "星期四",
+  "date_display": "2026年12月3日 星期四",
+  "city": "上海",
+  "audience": "幼儿园大班（5—6岁）",
+  "duration_minutes": "5—10",
+  "execution_time_beijing": "2026-12-01T12:02:17+08:00",
+  "share_date_rule": "北京时间周二执行，制作同周周四分享的一期；不替换12月1日周二一期。",
+  "pptx": "今日新闻-2026-12-03.pptx",
+  "intro": "大家好！今天是12月3日，星期四。上海的天气预报是多云，有小雨，气温16到23度。［停3秒］今天我们要看火箭升空、考古队挖过的地方，还有一场热闹的舞蹈。准备好了吗？",
+  "outro": "我们看完了三条新闻。［停5秒］请选一条你最喜欢的新闻，用一句话讲给旁边的小朋友听。［同桌轮流说，每人约20秒］谢谢大家！",
+  "weather": {
+    "date": "2026-12-03",
+    "weekday": "星期四",
+    "city": "上海",
+    "condition": "多云，有小雨",
+    "low_c": 16,
+    "high_c": 23,
+    "display": "上海｜12月3日 星期四｜多云，有小雨｜16–23℃",
+    "source_name": "上海市气象局 · 上海中心气象台五日预报",
+    "source": "http://sh.cma.gov.cn/sh/tqyb/#AQI",
+    "issued_at": "2026-12-01T10:00:00+08:00",
+    "issued_display": "12月1日10:00发布",
+    "checked_at": "2026-12-01T12:11+08:00",
+    "checked_display": "北京时间12月1日12:11查询",
+    "note": "这是预报，不是实况；分享当天可以再看一次。"
+  },
+  "news": [
+    {
+      "id": "space",
+      "topic": "航天",
+      "title": "火箭送飞船上天，给空间站送补给",
+      "body": [
+        "11月29日，一枚火箭在美国佛罗里达州升空，把天鹅座货运飞船送上了太空。",
+        "飞船装着给国际空间站的生活用品和做实验用的材料。"
+      ],
+      "question": "如果你给空间站寄包裹，会放进什么？",
+      "practice": [
+        "先请大家看照片：你看见火箭和它下方的亮光了吗？［看图10秒］",
+        "读出标题和两句新闻。［每句后停3秒］这张照片拍的是发射，不是飞船到达空间站的时候。",
+        "打个比方：空间站就像一间绕着地球飞的小实验室。宇航员在那里生活，也在那里做实验。飞船像送快递的小车，把他们需要的东西送过去。［停5秒］",
+        "问：如果你给空间站寄包裹，会放进什么？为什么？［请两位小朋友各说一句，再翻页］"
+      ],
+      "event_date": "2026-11-29",
+      "event_at_local": "2026-11-29T10:47:00-05:00",
+      "event_at_beijing": "2026-11-29T23:47:00+08:00",
+      "reported_at": "2026-11-29（美国当地日期）",
+      "location": "美国佛罗里达州卡纳维拉尔角太空军基地40号发射台",
+      "organization": "NASA、Northrop Grumman、SpaceX",
+      "people": "NASA 报道作者 Gerelle Q. Dodson",
+      "publisher": "美国国家航空航天局（NASA）",
+      "original_title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "image": "assets/cygnus-launch.jpg",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+      "photo_date": "2026-11-29",
+      "alt": "执行这次补给任务的火箭从发射场升空。",
+      "caption": "搭载天鹅座货运飞船的火箭在佛罗里达州升空。",
+      "credit": "NASA 供图",
+      "license_label": "NASA 图片使用指南",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "verification": "原文确认发射地点、时间与补给内容。照片是本次发射实拍；不根据原稿中的计划时间推断飞船已到达。"
+    },
+    {
+      "id": "pottery",
+      "topic": "考古",
+      "title": "两片古陶片，藏着什么线索？",
+      "body": [
+        "11月30日，研究人员公布了新发现：他们在实验室里比较了两片从阿塞拜疆一处遗址挖出的古陶片。",
+        "仪器测出的结果不完全一样，但光靠这两片陶片，还不能确定古人是怎么烧制的。"
+      ],
+      "question": "想分辨两片陶片，除了颜色，你还会比一比什么？",
+      "practice": [
+        "看看照片：这里是挖出陶片的地方，照片里不是陶片本身。你能找出地上分开的几个小方格吗？［看图10秒］",
+        "读出标题和两句新闻。［每句后停3秒］陶片是陶罐、陶碗一类东西碎掉后留下的小块。考古队去年挖到了它们，这次的新消息是研究结果。",
+        "教室里的小实验：请老师拿两张纸，一张平滑，一张揉出褶皱。［停5秒］还是纸，但看起来、摸起来不一样。这只是帮助我们想象怎么比较，不是论文里的实验。",
+        "问：想分辨两片陶片，除了颜色，你还会比一比什么？［请孩子说花纹、形状、厚薄等，不让孩子触摸真实碎陶片］"
+      ],
+      "event_date": "2026-11-30",
+      "reported_at": "2026-11-30（论文发表）",
+      "location": "阿塞拜疆亚尔德姆雷区维拉什恰伊（Vilashchay）遗址；两件样品于2025年出土",
+      "organization": "PLOS ONE（论文发表期刊）",
+      "people": "论文作者 Ahadova、Ahadov、Mammadov",
+      "publisher": "PLOS ONE",
+      "original_title": "Preliminary ATR-FTIR and SEM comparison of two ceramic sherds from the Vilashchay settlement (Azerbaijan)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0359322",
+      "image": "assets/excavation.png",
+      "image_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0359322.g003&type=large",
+      "photo_date": "遗址发掘照片，原图注未单列拍摄日期",
+      "alt": "维拉什恰伊遗址的考古发掘区整体照片。",
+      "caption": "两片陶片出土的遗址，照片里是发掘区。",
+      "credit": "Ahadova 等，《PLOS ONE》图3（CC BY 4.0）",
+      "license_label": "CC BY 4.0 许可",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "verification": "照片为论文图3、同一发掘区总览，未把照片误说成陶片特写。论文报告两件样品的光谱特征有定性差别，未据此确认古人的具体烧陶做法。"
+    },
+    {
+      "id": "dance",
+      "topic": "舞台艺术",
+      "title": "印度电影节上，不同舞步跳到一起",
+      "body": [
+        "11月28日，第57届印度国际电影节在果阿闭幕，舞台上有唱歌和跳舞的节目。",
+        "其中一个节目把印度和西方的舞步编在一起，让大家在同一场表演里看到不同的跳法。"
+      ],
+      "question": "如果把你和朋友的动作接起来，会变成怎样的一小段舞？",
+      "practice": [
+        "看看闭幕表演的照片：演员穿着什么颜色的衣服？你看到他们把手举到哪里？［看图10秒］",
+        "读出标题和两句新闻。［每句后停3秒］闭幕就是活动办到最后一天，大家用一场表演来道别。照片是闭幕演出现场，不确定是哪一个节目。",
+        "我们也来试一试：第一位小朋友拍两下手，第二位小朋友摆两下手。［原地做动作］大家按顺序把这两个动作连起来。",
+        "问：如果把你和朋友的动作接起来，会变成怎样的一小段舞？［请一组示范，给大家10秒再一起做一次］"
+      ],
+      "event_date": "2026-11-28",
+      "reported_at": "2026-11-28T21:58:00+05:30",
+      "location": "印度果阿，第57届印度国际电影节闭幕式",
+      "organization": "印度国际电影节（IFFI）、印度国家电影发展公司（NFDC）",
+      "people": "电影节总监 Ashutosh Gowariker；PIB 电影节报道团队",
+      "publisher": "印度政府新闻信息局（PIB）",
+      "original_title": "Goa Calls Cut, But Cinema Keeps Rolling: IFFI 2026 Bows Out on a High!",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343308&reg=48&lang=2",
+      "image": "assets/goa-dance.jpg",
+      "image_processing": "原站文件含多帧；取主照片等比缩小为 1800×1200 的普通 JPEG，未裁剪或修饰。" ,
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/nov/SUB_3408.JPG_20261128222738_3424b3.jpeg",
+      "photo_date": "2026-11-28",
+      "alt": "印度国际电影节闭幕式上，一群舞者在灯光下表演。",
+      "caption": "印度果阿电影节闭幕演出现场。",
+      "credit": "印度政府新闻信息局（PIB）供图",
+      "license_label": "印度政府新闻信息局版权政策",
+      "license_url": "https://www.pib.gov.in/content/102_2_Copyright-Policy.aspx?reg=3&lang=%202",
+      "verification": "官方稿确认节目 BLOOM 融合印度和西方舞蹈等表现形式。图为同场闭幕演出现场，原图没有标注节目名或个人摄影署名。"
+    }
+  ]
+}
