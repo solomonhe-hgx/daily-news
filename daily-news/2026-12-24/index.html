@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小小新闻播报 · 2026年12月24日 星期四</title><style>
+:root{color-scheme:light;--ink:#173a31;--paper:#f6f2e8;--white:#fffcf5;--muted:#465d52;--line:#d4ddd3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+main{width:min(1320px,100%);padding:24px clamp(16px,4vw,48px) 32px;margin:auto}a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9a3b2b;outline-offset:3px}
+.masthead{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px 24px;border-bottom:1px solid var(--line);padding:0 0 16px}
+h1{font-size:clamp(28px,4.1vw,54px);letter-spacing:.025em;line-height:1.12;margin:0 0 6px} .date{font-size:clamp(16px,2vw,22px);font-weight:700}.timing{color:var(--muted)}
+.weather{padding:12px 15px;background:#e5f2ed;border:1px solid #a8c8b9;border-radius:12px;line-height:1.45}.weather strong{display:block;font-size:clamp(19px,2vw,25px)}.weather-meta{display:block;margin-top:3px;font-size:13px;color:var(--muted)}
+.toolbar{margin:15px 0 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.toolbar button,.jump,.download{display:inline-flex;align-items:center;min-height:42px;border:1px solid #a7baae;background:var(--white);border-radius:8px;color:var(--ink);padding:7px 13px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}.toolbar button{font-family:inherit;font-size:16px;font-weight:700}.toolbar button[hidden]{display:none}.toolbar button:disabled{opacity:.48;cursor:default}.jump[aria-current="true"],.download{background:var(--ink);color:white;border-color:var(--ink)} .download{margin-left:auto}.key-hint{color:var(--muted);font-size:13px}.key-hint:empty{display:none}
+.story{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:clamp(15px,3vw,32px);border-top:5px solid var(--topic);margin-bottom:18px;scroll-margin-top:12px}.story-head{color:var(--topic);font-size:16px;font-weight:800}.topic{margin-left:10px;padding:3px 8px;border-radius:5px;background:var(--tint)}
+h2{font-size:clamp(27px,4vw,48px);line-height:1.24;color:var(--ink);margin:11px 0 20px;overflow-wrap:anywhere}
+.story-grid{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:clamp(16px,3.6vw,44px);align-items:center}
+figure{margin:0}img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;background:#edf0e9;border-radius:8px}figcaption{margin-top:8px;font-size:clamp(13px,1.7vw,16px);line-height:1.42;color:var(--muted)}.credit{display:block;font-size:13px}
+.story-copy p{font-size:clamp(23px,2.5vw,32px);line-height:1.5;margin:0 0 14px;overflow-wrap:anywhere}
+.source{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.65}details{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}summary{font-weight:750;cursor:pointer;font-size:17px}details p{font-size:18px;line-height:1.65;margin:12px 0}details strong{display:block;color:var(--topic)}footer{color:var(--muted);font-size:14px;line-height:1.6}
+:fullscreen{overflow:auto;background:var(--paper)}@media(max-width:760px){.masthead,.story-grid{grid-template-columns:1fr}.download{margin-left:0}.story-copy p{font-size:23px}.key-hint{display:none}}@media print{.story[hidden]{display:block}.story{break-inside:avoid}.toolbar,details{display:none}main{padding:0}}
+
+.practice-extra{margin:0 0 16px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--white);--topic:#176659}
+figcaption .credit a{text-underline-offset:2px}
+@media(max-width:760px){.timing{display:block;margin-top:4px}.toolbar{gap:6px}.story-grid{gap:14px}}
+</style></head>
+<body><main>
+<header class="masthead"><div><h1>小小新闻播报</h1><time class="date" datetime="2026-12-24">2026年12月24日 星期四</time> <span class="timing">· 大班课堂分享 5–10 分钟</span></div>
+<aside class="weather" aria-label="12月17日上海天气预报"><strong>12月17日 · 上海 · 多云转小雨 · 3–7℃</strong><span class="weather-meta"><a href="http://sh.cma.gov.cn/sh/tqyb/jrtq/">上海市气象局 · 上海中心气象台</a> · 2026-12-15 12:07（北京时间）查询</span></aside></header>
+<nav class="toolbar" aria-label="新闻翻页"><button id="prev" hidden type="button">上一条</button><a class="jump" href="#news-1">1 · 航天</a><a class="jump" href="#news-2">2 · 能源工程</a><a class="jump" href="#news-3">3 · 体育</a><button id="next" hidden type="button">下一条</button><button id="full" hidden type="button">全屏</button><span id="mode" class="key-hint" aria-live="polite"></span><a class="download" href="今日新闻-2026-12-24.pptx" download>下载 PPT</a></nav>
+<details class="practice-extra"><summary>练习讲稿：开场和天气</summary><p><strong>开场和天气｜约45秒</strong>小朋友们好！今天是12月24日，星期四。我来给大家播报三条新闻。上海12月17日的天气预报是多云转小雨，最低3度，最高7度。出门记得穿暖和一点。［停两秒］如果要去户外，你会带什么？［请一位小朋友回答］</p></details>
+<article class="story" id="news-1" aria-labelledby="title-1" style="--topic:#176659;--tint:#E5F2ED">
+  <header class="story-head"><span>第 1 条 / 3 条</span><span class="topic">航天</span>
+    <h2 id="title-1" data-field="title">长征十二号火箭把一组卫星送上太空</h2></header>
+  <div class="story-grid">
+    <figure><img src="assets/long-march-12.jpg" alt="人们在海南文昌观看长征十二号火箭升空。" width="930" height="620">
+      <figcaption><span data-field="caption">人们在海南文昌观看长征十二号火箭升空。</span><span class="credit"><a data-field="credit" href="https://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213966.shtml">中新社记者 骆云飞 摄</a></span></figcaption></figure>
+    <div class="story-copy">
+      <p data-field="sentence-1">12月14日，长征十二号火箭从海南文昌起飞，把一组卫星送上了太空。</p>
+      <p data-field="sentence-2">这些卫星顺利到达了预定的轨道，可以沿着这条路线绕地球飞。</p>
+    </div>
+  </div>
+  <div class="source"><a data-field="source" href="https://www.news.cn/photo/20261214/5fe59ffe6f0143fda81be1cbc2878099/c.html">报道：新华网（新华社） · 12月14日 17:26（北京时间）</a> · 海南文昌 · 海南商业航天发射场</div>
+  <details><summary>练习讲稿（含停顿和提问）</summary><p><strong>看图和播报｜约35秒</strong>请看这张照片，你能找到火箭吗？［停两秒，指给大家看］接着读上面的两句新闻，在“太空”后停两秒。</p><p><strong>小科普，不是新闻｜约30秒</strong>轨道是卫星在太空中飞的路线，不是用材料铺出来的路。伸出一根手指，在空中画个圈，我们来想象卫星绕地球飞。</p><p><strong>提问和过渡｜约35秒</strong>你知道卫星在太空里还能做什么吗？［等五秒，请一两位小朋友回答］有些卫星从高处拍地球，有些帮助传送消息。接下来，我们到四川看一座水电站。</p></details>
+</article>
+<article class="story" id="news-2" aria-labelledby="title-2" style="--topic:#704F17;--tint:#F8EFDA">
+  <header class="story-head"><span>第 2 条 / 3 条</span><span class="topic">能源工程</span>
+    <h2 id="title-2" data-field="title">双江口水电站的四台发电机都能供电了</h2></header>
+  <div class="story-grid">
+    <figure><img src="assets/shuangjiangkou.jpg" alt="双江口水电站里面的发电厂房。" width="700" height="393">
+      <figcaption><span data-field="caption">双江口水电站里面的发电厂房。</span><span class="credit"><a data-field="credit" href="https://www.chinanews.com.cn/cj/2026/12-14/10748404.shtml">中国能建葛洲坝机电公司 供图</a></span></figcaption></figure>
+    <div class="story-copy">
+      <p data-field="sentence-1">12月14日，四川双江口水电站的最后一台发电机通过了试运行。</p>
+      <p data-field="sentence-2">从这一天起，水电站的四台发电机都能正式供电了。</p>
+    </div>
+  </div>
+  <div class="source"><a data-field="source" href="https://www.chinanews.com.cn/cj/2026/12-14/10748404.shtml">报道：中国新闻网 · 12月14日 17:15（北京时间）</a> · 四川阿坝 · 大渡河双江口水电站（马尔康市、金川县境内）</div>
+  <details><summary>练习讲稿（含停顿和提问）</summary><p><strong>看图和播报｜约35秒</strong>这张照片拍的是水电站里面的厂房。请读上面两句新闻，读到“四台”时伸出四根手指。［停两秒］试运行，就是正式工作前先开动机器，看看它能不能正常工作。</p><p><strong>小科普，不是新闻｜约30秒</strong>想象流水推着一个大水轮转，水轮带动发电机转起来，就能发电。我们用手比一比轮子转的样子。</p><p><strong>提问和过渡｜约35秒</strong>你家里有哪些东西需要用电？［等五秒，请一两位小朋友回答］电灯和冰箱都要用电。接下来，一起去看一场篮球比赛。</p></details>
+</article>
+<article class="story" id="news-3" aria-labelledby="title-3" style="--topic:#9A3B2B;--tint:#F8ECE3">
+  <header class="story-head"><span>第 3 条 / 3 条</span><span class="topic">体育</span>
+    <h2 id="title-3" data-field="title">北京北控队靠最后一记三分球赢了比赛</h2></header>
+  <div class="story-grid">
+    <figure><img src="assets/beikong-basketball.png" alt="北控队的张帆和贾尔斯（右）在比赛中庆祝得分。" width="999" height="666">
+      <figcaption><span data-field="caption">北控队的张帆和贾尔斯（右）在比赛中庆祝得分。</span><span class="credit"><a data-field="credit" href="https://www.xinhuanet.com/sports/20261215/820da0c4106c43049163911026d6155b/c.html">新华社记者 吴鲁 摄</a></span></figcaption></figure>
+    <div class="story-copy">
+      <p data-field="sentence-1">12月14日晚，北京北控队和广州队在广州打了一场篮球比赛。</p>
+      <p data-field="sentence-2">比赛快结束时，北控队的里勒投进一个三分球，北控队以105比104赢了广州队。</p>
+    </div>
+  </div>
+  <div class="source"><a data-field="source" href="https://www.xinhuanet.com/sports/20261215/820da0c4106c43049163911026d6155b/c.html">报道：新华网（新华社） · 12月15日 09:55（北京时间）</a> · 广东广州</div>
+  <details><summary>练习讲稿（含停顿和提问）</summary><p><strong>看图和播报｜约35秒</strong>看看照片里的两位队友，他们在做什么？［停两秒］接着读上面两句新闻，读到比分时放慢一点：一百零五，比，一百零四。</p><p><strong>小规则，不是新闻｜约30秒</strong>篮球场上有一条三分线。从三分线外投进一个球，就能得三分。伸出三个手指，一起来数一数：一、二、三。</p><p><strong>提问｜约35秒</strong>一百零五比一百零四多几分？［等五秒，请一两位小朋友回答］从104再数一个，就是105，所以北控队赢了一分。</p></details>
+</article>
+<details class="practice-extra"><summary>练习讲稿：收尾</summary><p><strong>收尾｜约45秒</strong>今天我们看了火箭升空，认识了用水发电的机器，还听了一场篮球比赛的故事。你想把哪条新闻讲给家里人听？［等五秒，请一两位小朋友说说］谢谢大家听我的播报！</p></details>
+<footer>上面保留的是12月17日的预报，不是12月24日的预报。分享当天请再看一眼最新天气。 · <a href="sources.json">新闻与图片来源</a> · <a href="../">最新一期</a></footer>
+</main><script>
+(()=>{
+  const items=[...document.querySelectorAll('article.story')], jumps=[...document.querySelectorAll('.jump')];
+  const prev=document.querySelector('#prev'), next=document.querySelector('#next'), full=document.querySelector('#full'), hint=document.querySelector('#mode');
+  let active=0;
+  const fromHash=()=>Math.max(0,items.findIndex(el=>('#'+el.id)===location.hash));
+  const load=(i,reset=false)=>{
+    active=Math.min(items.length-1,Math.max(0,i));
+    items.forEach((el,n)=>{el.hidden=n!==active;if(n!==active)el.querySelector('details').open=false});
+    jumps.forEach((el,n)=>el.setAttribute('aria-current',n===active?'true':'false'));
+    prev.disabled=active===0;next.disabled=active===items.length-1;
+    hint.textContent='第 '+(active+1)+' 条 · ← → 翻页';
+    if(reset)window.scrollTo(0,0);
+  };
+  const go=i=>{if(i<0||i>=items.length||i===active)return;location.hash=items[i].id;load(i,true)};
+  prev.hidden=false;next.hidden=false;full.hidden=false;load(fromHash());
+  jumps.forEach((el,n)=>el.addEventListener('click',e=>{e.preventDefault();go(n)}));
+  prev.addEventListener('click',()=>go(active-1));next.addEventListener('click',()=>go(active+1));
+  addEventListener('hashchange',()=>load(fromHash(),true));
+  addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest?.('input,textarea,select,[contenteditable]'))return;
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(active+(e.key==='ArrowRight'?1:-1))}});
+  full.addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();
+    else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();
+    else throw new Error();}catch{hint.textContent='此浏览器不支持网页按钮全屏，请使用浏览器的全屏菜单。'}});
+  document.addEventListener('fullscreenchange',()=>{full.textContent=document.fullscreenElement?'退出全屏':'全屏'});
+})();
+</script></body></html>
