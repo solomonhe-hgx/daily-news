@@ -1,0 +1,114 @@
+{
+  "share_date": "2026-12-24",
+  "weekday": "星期四",
+  "edition": "课堂版",
+  "weather": {
+    "date": "2026-12-24",
+    "weekday": "星期四",
+    "city": "上海",
+    "weather": "小雨",
+    "low_c": 8,
+    "high_c": 11,
+    "source": "中央气象台",
+    "url": "https://www.nmc.cn/publish/forecast/ASH/shanghai.html",
+    "issued_at": "2026-12-22T12:00:00+08:00",
+    "checked_at": "2026-12-22T12:01:02+08:00"
+  },
+  "news": [
+    {
+      "topic": "航天",
+      "title": "快舟一号甲火箭送两颗卫星上太空",
+      "sentences": [
+        "12月22日凌晨，快舟一号甲火箭从酒泉卫星发射中心升空。",
+        "它把两颗卫星送进了预定轨道，卫星可以沿着这条路线绕地球飞。",
+        "算上这一次，快舟一号甲这种火箭已经飞了31次。"
+      ],
+      "event_date": "2026-12-22",
+      "place": "酒泉卫星发射中心",
+      "organizations": [
+        "酒泉卫星发射中心",
+        "快舟航天空间科技有限公司"
+      ],
+      "report": {
+        "name": "新华社",
+        "published_at": "2026-12-22T03:50:44+08:00",
+        "url": "https://app.xinhuanet.com/news/article.html?articleId=202612223316265694f747d1b549f2af46614e2c"
+      },
+      "additional_sources": [
+        {
+          "name": "科技日报（第31次飞行）",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/22/content_633831.html"
+        }
+      ],
+      "photo": {
+        "file": "assets/kuaizhou.png",
+        "url": "https://www.news.cn/20261222/3316265694f747d1b549f2af46614e2c/ulOaF10p5aCUX61x.jpeg",
+        "caption": "快舟一号甲火箭在夜空中升起。",
+        "credit": "新华社发（汪江波 摄）"
+      }
+    },
+    {
+      "topic": "传统文化",
+      "title": "山东泰安的小朋友学包饺子迎冬至",
+      "sentences": [
+        "12月21日，山东泰安的一家幼儿园办了一场迎冬至的活动。",
+        "小朋友跟着老师学，把馅儿包进面皮里。",
+        "在我国北方，很多家庭会在冬至吃饺子。"
+      ],
+      "event_date": "2026-12-21",
+      "place": "山东泰安",
+      "organizations": [
+        "泰安师范附属学校幼儿园"
+      ],
+      "report": {
+        "name": "中国新闻网",
+        "published_at": "2026-12-21T21:13:57+08:00",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752544.shtml"
+      },
+      "additional_sources": [
+        {
+          "name": "中国天气网报道（看看头条转载：冬至习俗）",
+          "url": "https://kan.china.com/article/5583546.html"
+        }
+      ],
+      "photo": {
+        "file": "assets/taian-dumplings.jpg",
+        "url": "https://i2.chinanews.com.cn/simg/ypt/2026/261221/be028be5-55c3-4de8-9a61-87147469cfe5_zsite.JPG",
+        "caption": "老师在桌边指导小朋友包饺子。",
+        "credit": "中国新闻网 · 付刚 摄"
+      }
+    },
+    {
+      "topic": "社区互助",
+      "title": "韩国大田的中学生接力给邻居送煤球",
+      "sentences": [
+        "12月19日，韩国大田有50多名中学生参加了一次送煤球的志愿活动。",
+        "大家一个接一个地传，把用来取暖的煤球送到邻居家。",
+        "他们一共帮了4户人家，每户都收到了300块煤球。"
+      ],
+      "event_date": "2026-12-19",
+      "place": "韩国大田市中央洞",
+      "organizations": [
+        "大田西中学学生会",
+        "中村社会福利馆"
+      ],
+      "report": {
+        "name": "News Free Zone",
+        "published_at": "2026-12-22T09:16:00+09:00",
+        "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725313"
+      },
+      "additional_sources": [
+        {
+          "name": "THE FACT（同一活动）",
+          "url": "https://m.tf.co.kr/read/releasecopy/2403425.htm"
+        }
+      ],
+      "photo": {
+        "file": "assets/daejeon-relay.jpg",
+        "url": "https://cms.newsfreezone.co.kr/news/photo/202612/725313_775716_2121.jpg",
+        "caption": "学生们戴着手套，在巷子里帮忙传递物品。",
+        "credit": "大田市教育厅 供图"
+      }
+    }
+  ]
+}
