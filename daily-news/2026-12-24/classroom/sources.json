@@ -16,35 +16,40 @@
   },
   "news": [
     {
-      "topic": "航天",
-      "title": "快舟一号甲火箭送两颗卫星上太空",
+      "topic": "工程科普",
+      "title": "武汉一段高铁桥梁在空中转了个身",
       "sentences": [
-        "12月22日凌晨，快舟一号甲火箭从酒泉卫星发射中心升空。",
-        "它把两颗卫星送进了预定轨道，卫星可以沿着这条路线绕地球飞。",
-        "算上这一次，快舟一号甲这种火箭已经飞了31次。"
+        "12月22日凌晨，武汉一段弯弯的高铁桥梁在空中慢慢转了个身。",
+        "工程师先找准能稳稳托住桥梁的支点，再用桥墩底下的转盘带着它转。",
+        "一个小时后，桥梁转到了预定的位置，横跨在原有的铁轨上方。"
       ],
       "event_date": "2026-12-22",
-      "place": "酒泉卫星发射中心",
+      "place": "湖北武汉横店片区 · 合武高铁建设现场",
       "organizations": [
-        "酒泉卫星发射中心",
-        "快舟航天空间科技有限公司"
+        "武铁武汉工程建设指挥部",
+        "铁四院",
+        "中铁七局"
       ],
       "report": {
-        "name": "新华社",
-        "published_at": "2026-12-22T03:50:44+08:00",
-        "url": "https://app.xinhuanet.com/news/article.html?articleId=202612223316265694f747d1b549f2af46614e2c"
+        "name": "湖北日报",
+        "published_at": "2026-12-22T19:04:14+08:00",
+        "url": "http://www.ctdsb.net/c1740_202612/2939171.html"
       },
       "additional_sources": [
         {
-          "name": "科技日报（第31次飞行）",
-          "url": "https://www.stdaily.com/web/gdxw/2026-12/22/content_633831.html"
+          "name": "央视新闻（平衡支点及转体过程）",
+          "url": "https://news.cctv.cn/2026/12/22/ARTI2MGtcXKBL3QL1c7VdAfS261222.shtml"
+        },
+        {
+          "name": "武汉市交通运输局（桥墩下的转盘）",
+          "url": "https://jtj.wuhan.gov.cn/jtzx/zwdt/202612/t20261223_2902290.shtml"
         }
       ],
       "photo": {
-        "file": "assets/kuaizhou.png",
-        "url": "https://www.news.cn/20261222/3316265694f747d1b549f2af46614e2c/ulOaF10p5aCUX61x.jpeg",
-        "caption": "快舟一号甲火箭在夜空中升起。",
-        "credit": "新华社发（汪江波 摄）"
+        "file": "assets/wuhan-bridge-turn.jpg",
+        "url": "https://hbrbapp.hubeidaily.net/9bfea1d5506c4ba6a6d522a784adbcd1.jpg",
+        "caption": "武汉高铁桥梁转体施工现场。",
+        "credit": "湖北日报全媒记者 柯皓 摄"
       }
     },
     {
