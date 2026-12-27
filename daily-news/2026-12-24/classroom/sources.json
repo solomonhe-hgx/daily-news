@@ -84,35 +84,48 @@
       }
     },
     {
-      "topic": "社区互助",
-      "title": "韩国大田的中学生接力给邻居送煤球",
+      "topic": "考古科普",
+      "title": "考古队找到了古人煮盐的长灶",
       "sentences": [
-        "12月19日，韩国大田有50多名中学生参加了一次送煤球的志愿活动。",
-        "大家一个接一个地传，把用来取暖的煤球送到邻居家。",
-        "他们一共帮了4户人家，每户都收到了300块煤球。"
+        "12月22日传来消息，重庆彭水的制盐遗址入选川渝重要考古发现。",
+        "考古人员在那里找到一座8米长的灶，两千多年前的人用它煮盐。",
+        "他们做实验还原了古人的办法：先把咸水煮浓，再倒进陶罐里结出盐粒。"
       ],
-      "event_date": "2026-12-19",
-      "place": "韩国大田市中央洞",
+      "event_date": "2026-12-17/2026-12-19",
+      "place": "重庆彭水郁山镇 · 中堡盐业遗址",
       "organizations": [
-        "大田西中学学生会",
-        "中村社会福利馆"
+        "重庆市文物局",
+        "四川省文物局",
+        "重庆市文物考古研究院"
       ],
       "report": {
-        "name": "News Free Zone",
-        "published_at": "2026-12-22T09:16:00+09:00",
-        "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725313"
+        "name": "重庆日报",
+        "published_at": "2026-12-22T10:44+08:00",
+        "url": "https://www.cqrb.cn/news/21/2026-12-22/2850483.html"
       },
       "additional_sources": [
         {
-          "name": "THE FACT（同一活动）",
-          "url": "https://m.tf.co.kr/read/releasecopy/2403425.htm"
+          "name": "重庆市文化旅游委（年度评选通报）",
+          "url": "https://whlyw.cq.gov.cn/zwxx_221/bmdt/gzdt/202612/t20261223_16821823.html"
+        },
+        {
+          "name": "国家文物局（发掘和制盐工艺）",
+          "url": "http://www.ncha.gov.cn/art/2026/6/25/art_722_203428.html"
+        },
+        {
+          "name": "中国文物报（考古团队的发掘简报：盐灶长度、模拟实验）",
+          "url": "http://www.zhongguowenwubao.com/portal/DigitPager/paperDetail/publishdate/2026-08-20/paperId/22837/id/112647"
+        },
+        {
+          "name": "重庆市文物考古研究院（影像出处）",
+          "url": "http://www.cqkaogu.cn/web/article/1469381125717106688/web/content_1469381125717106688.html"
         }
       ],
       "photo": {
-        "file": "assets/daejeon-relay.jpg",
-        "url": "https://cms.newsfreezone.co.kr/news/photo/202612/725313_775716_2121.jpg",
-        "caption": "学生们戴着手套，在巷子里帮忙传递物品。",
-        "credit": "大田市教育厅 供图"
+        "file": "assets/pengshui-salt-site.jpg",
+        "url": "https://www.cqkaogu.cn/stacteresource/30094/REPRINT/MEDIA/PICTURE/2026/2/6/742432f2b46d43b18026882cb7dea6c9_wh1920x1394.jpg",
+        "caption": "从空中俯看重庆彭水中堡盐业遗址。",
+        "credit": "重庆市文物考古研究院 · 娄亮 供图"
       }
     }
   ]
