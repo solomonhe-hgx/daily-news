@@ -1,0 +1,119 @@
+{
+  "share_date": "2026-12-29",
+  "weather": {
+    "date": "2026-12-29",
+    "weekday": "星期二",
+    "city": "上海",
+    "forecast": "多云",
+    "low_c": 3,
+    "high_c": 12,
+    "source": "上海中心气象台",
+    "url": "http://sh.cma.gov.cn/sh/tqyb/wrtqyb/?t=20261217x",
+    "published_at": "2026-12-28T10:00:00+08:00",
+    "checked_at": "2026-12-28T14:09+08:00"
+  },
+  "news": [
+    {
+      "topic": "节气",
+      "title": "冬至过后，白天一点点变长",
+      "sentences": [
+        "12月22日，我们迎来了冬至。",
+        "地球像是斜着身子，一年绕太阳转一圈。",
+        "到了冬至，地球的北半边背向太阳斜得最多，所以上海的白天最短，夜晚最长。",
+        "从这天起，上海的白天又会一点一点变长。",
+        "过冬至时，北方不少地方吃饺子，福建的小朋友和老师一起做汤圆，圆圆的汤圆让人想到一家人团圆。"
+      ],
+      "place": "福建省莆田市仙游县实验幼儿园",
+      "event_date": "2026-12-21",
+      "report_date": "2026-12-21T19:19:16+08:00",
+      "sources": [
+        {
+          "name": "中国新闻网 · 12月21日",
+          "url": "https://www.chinanews.com/tp/2026/12-21/10752479.shtml"
+        },
+        {
+          "name": "香港天文台 · 节气日期",
+          "url": "https://www.hko.gov.hk/tc/gts/astronomy/Solar_Term.htm#1"
+        },
+        {
+          "name": "新华社 · 冬至与习俗",
+          "url": "https://www.news.cn/politics/20261222/d61f178f5dbc4a24a4fc5469b5151dc1/c.html#1"
+        },
+        {
+          "name": "哈工大 · 地轴与太阳光",
+          "url": "https://today.hit.edu.cn/article/2026/12/23/134740"
+        }
+      ],
+      "photo": {
+        "file": "assets/tangyuan.jpg",
+        "url": "https://i2.chinanews.com.cn/simg/ypt/2026/261221/135b790b-8bd0-4fff-b701-d784bbf5014e_zsite.jpeg",
+        "caption": "福建仙游的小朋友做汤圆 · 中新社记者 吕明 摄",
+        "credit": "中新社记者 吕明 摄"
+      }
+    },
+    {
+      "topic": "天气",
+      "title": "上海变冷了，浙江山里下了雪",
+      "sentences": [
+        "上个周末，上海一下子冷了起来。",
+        "27日一早，市区的气温已经降到了零下。",
+        "就在前一天，浙江四明山还飘起了雪。",
+        "雪落在山路上，像给大地盖了一层白被子。",
+        "再来看看上海今天的天气：预报说是多云，最低3度，最高12度。"
+      ],
+      "place": "浙江宁波余姚四明山国家森林公园",
+      "event_date": "2026-12-26",
+      "report_date": "2026-12-26T14:48:49+08:00",
+      "sources": [
+        {
+          "name": "上海降温：上海市气象服务中心",
+          "url": "http://www.weather.com.cn/shanghai/gdtp/12/4911260.shtml"
+        },
+        {
+          "name": "浙江下雪：宁波发布",
+          "url": "https://ypstatic.cnnb.com.cn/yppage-shareH5/news/share/news_detail?modeType=0&newsId=6b2f6346e4b0b2eeacc79120&type=news"
+        },
+        {
+          "name": "上海预报：上海中心气象台",
+          "url": "http://sh.cma.gov.cn/sh/tqyb/wrtqyb/?t=20261217x"
+        }
+      ],
+      "photo": {
+        "file": "assets/snow.jpg",
+        "url": "https://imampub-product.cnnb.com.cn/2136715841059938308_1280px.gif",
+        "caption": "浙江宁波四明山雪景 · 龚江州 摄（原报道动图截图）",
+        "credit": "龚江州 摄"
+      }
+    },
+    {
+      "topic": "动物科普",
+      "title": "田里来了白头鹤",
+      "sentences": [
+        "12月27日，湖南的一片田里来了一群长腿鸟。",
+        "仔细一看，有几只头白白的，身子是灰色的，原来是白头鹤。",
+        "它们低着头，和别的鸟一起在田里找吃的。",
+        "收完稻子的田里，还有掉在地上的谷粒，可以给它们当饭吃。",
+        "要是我们也碰见了，就远远地看，别走近，也别喂它们。"
+      ],
+      "place": "湖南岳阳市屈原管理区凤凰乡磊石村",
+      "event_date": "2026-12-27",
+      "report_date": "2026-12-28T00:11:52+08:00",
+      "sources": [
+        {
+          "name": "岳阳新闻网 · 12月27日",
+          "url": "https://www.0730news.com/detail/?infoid=252702"
+        },
+        {
+          "name": "湖南日报·新湖南 · 12月28日",
+          "url": "https://www.hunantoday.cn/news/xhn/202612/34626173.html"
+        }
+      ],
+      "photo": {
+        "file": "assets/crane.jpg",
+        "url": "https://img2.voc.com.cn/9/2026/12/28/6af2ccd81b5b5bef83f9ce709898e008bd233c451798387880643.jpeg?pid=48513508",
+        "caption": "湖南岳阳田里的白头鹤 · 宋政军 摄（湖南图片库）",
+        "credit": "宋政军 摄（湖南图片库）"
+      }
+    }
+  ]
+}
