@@ -1,0 +1,94 @@
+{
+  "share_date": "2026-12-31",
+  "weekday": "星期四",
+  "checked_on": "2026-12-29",
+  "weather": {
+    "date": "2026-12-31",
+    "weekday": "星期四",
+    "city": "上海市区（徐家汇）",
+    "condition": "白天小雨，夜间多云",
+    "low_c": 8,
+    "high_c": 11,
+    "type": "预报",
+    "issued_at": "2026-12-29T10:00:00+08:00",
+    "data_updated_at": "2026-12-29T10:24:11+08:00",
+    "checked_at": "2026-12-29T12:05:00+08:00",
+    "source_name": "上海中心气象台",
+    "source": "http://sh.cma.gov.cn/sh/tqyb/wrtqyb/?v=20261219b",
+    "data_url": "http://smb.shweather.cn:5678/smb/Home/WeatherServiceFiveDay?stationid=58367"
+  },
+  "news": [
+    {
+      "topic": "交通工程",
+      "short": "新铁路",
+      "color": "8A3C28",
+      "title": "新铁路穿过贺兰山，小镇通火车了",
+      "body": [
+        ["12月28日，一列火车从内蒙古的一座新车站开出。", "这条新铁路穿过贺兰山，一直通到宁夏银川。", "小镇从这一天起有了火车。"],
+        ["以前从小镇到银川，大约要两个小时，现在只要五十分钟左右。", "到了银川，大家还可以换一趟火车，接着去更远的地方。"]
+      ],
+      "practice": ["大家好，今天是12月31日，星期四。上海白天可能下小雨，出门可以带上伞。接下来，我和大家分享三条新闻。", "请大家先看一眼车站和火车。［停两秒］读到“穿过贺兰山”时，可以用一只手比成山，另一只手当火车。", "“内蒙古”的“蒙”读 měng，“贺”读 hè。可以比一比：原来要两个小时，现在不到一个小时。讲完后停一下，再翻页。"],
+      "date": "2026-12-28",
+      "reported_at": "2026-12-28T16:05:36+08:00",
+      "location": "内蒙古阿拉善盟巴彦浩特站；线路通往宁夏银川",
+      "organizations": ["中国铁路兰州局集团有限公司"],
+      "publisher": "新华社",
+      "url": "https://www.news.cn/politics/20261228/f968deb5d1e04f8b9098ddb40cb5d4b8/c.html",
+      "image": "yinba-railway.png",
+      "photo_date": "2026-12-28",
+      "caption": "首趟列车准备驶出巴彦浩特站",
+      "credit": "新华社记者 王鹏 摄",
+      "image_url": "https://www.news.cn/politics/20261228/f968deb5d1e04f8b9098ddb40cb5d4b8/d1vgg1Tq0u50RbBo.jpeg",
+      "image_page": "https://www.news.cn/politics/20261228/f968deb5d1e04f8b9098ddb40cb5d4b8/c.html"
+    },
+    {
+      "topic": "校园文化",
+      "short": "小小皮影戏",
+      "color": "305C45",
+      "title": "河北的小学生在学校学演皮影戏",
+      "body": [
+        ["12月28日，河北乐亭的一所小学里，孩子们正在排练皮影戏《火焰山》。", "原来，白布后头有一盏灯，灯前有用薄皮做的小人。", "孩子们轻轻拨动小棍，小人的影子就跟着动。"],
+        ["这所学校不光教孩子们演戏，还教他们亲手刻皮影。", "家乡的老手艺，就这样到了孩子们手里。"]
+      ],
+      "practice": ["“乐亭”的“乐”读 lào。念完《火焰山》，先停两秒，请大家看照片里孩子手下那片薄薄的皮。", "可以用手比成小兔，照出影子，让大家看看手一动，影子怎么动。［给大家看一会儿］皮影戏里，人是用小棍让影人动起来的。", "如果还想多讲一句，可以指着照片说：演戏前，还要把皮片一点一点刻成小人。讲完停一下，再翻页。"],
+      "date": "2026-12-28",
+      "reported_at": "2026-12-28T19:24:46+08:00",
+      "location": "河北省唐山市乐亭县第三实验小学",
+      "organizations": ["乐亭县第三实验小学"],
+      "publisher": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215098.shtml",
+      "image": "shadow-carving.jpg",
+      "photo_date": "2026-12-28",
+      "caption": "乐亭县第三实验小学的学生在学刻皮影",
+      "credit": "中新社记者 韩冰 摄",
+      "image_url": "https://i2.chinanews.com.cn/simg/hd/2026/12/28/wc930x592_a6a319ac960f495a9d8c66f808928dc1.jpeg",
+      "image_page": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215107.shtml#nextpage"
+    },
+    {
+      "topic": "太空探索",
+      "short": "太空换泵",
+      "color": "285A73",
+      "title": "航天员走出空间站，在太空里换泵",
+      "body": [
+        ["到12月28日凌晨，两位航天员已经在空间站外装上了一个备用泵。", "这个泵是帮机器降温用的。", "它推着液体在管子里流，液体就能把机器的热带走。"],
+        ["换泵时，机械臂托着一位航天员，帮他把坏掉的泵搬到一旁。", "备用泵装上了，接下来还要接好管子，再试试它能不能工作。"]
+      ],
+      "practice": ["“泵”读 bèng。照片里能看见地球和空间站外的机械臂。请大家先找一找，机械臂像不像一只长长的手？［停两秒］", "降温可以这样想：用凉水冲一冲暖暖的手，流过的水就带走了一点热。这里只是打比方，空间站的管子里不全是水。", "这次是和地球上的工作人员一起完成的；别把装上备用泵说成已经全部修好。结尾：这就是今天的三条新闻，谢谢大家。"],
+      "date": "2026-12-28",
+      "event_time_span": "北京时间12月27日20:14至12月28日02:23；美国东部时间12月27日07:14至13:23",
+      "reported_at": "2026-12-28T04:43:15+08:00",
+      "location": "国际空间站外部",
+      "organizations": ["美国国家航空航天局（NASA）", "加拿大航天局（CSA）"],
+      "people": ["Anil Menon（阿尼尔·梅农）", "Joshua Kutryk（约书亚·库特里克）"],
+      "publisher": "新华社",
+      "url": "https://english.news.cn/20261228/8cf5e3e3a33f41678a1fc659749b0187/c.html",
+      "additional_sources": [{"name":"NASA 任务日志（出舱开始）", "url":"https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"}],
+      "image": "spacewalk.jpg",
+      "photo_date": "2026-12-27（美国东部时间）",
+      "caption": "机械臂协助航天员在舱外搬动故障泵",
+      "credit": "NASA 现场画面／Space.com 刊载",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/zp2TrjjZCCHXVHTq7jwGBY.jpg",
+      "image_page": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
+    }
+  ]
+}
